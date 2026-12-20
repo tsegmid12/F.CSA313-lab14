@@ -2,11 +2,11 @@
 
 GitHub public репозиторий: https://github.com/tsegmid12/F.CSA313-lab14
 
-> Оюутны нэр: бөглөх шаардлагатай · Код: бөглөх шаардлагатай
+> Оюутны нэр: Э.Цэгмид · Код: B232270107
 
 ## Орчны хувилбар
 
-`python --version`: Python 3.12.11. Pytest ажиллуулсан interpreter: Python 3.14.3, pytest 9.2.0 (`results/pytest-version.txt`). Node v22.21.0, Playwright 1.62.1 (`results/playwright-version.txt`). Оюутны нэр, кодыг ажлын хавтаснаас тогтоох боломжгүй тул зохиомлоор бөглөөгүй.
+`python --version`: Python 3.12.11. Pytest ажиллуулсан interpreter: Python 3.14.3, pytest 9.2.0 (`results/pytest-version.txt`). Node v22.21.0, Playwright 1.62.1 (`results/playwright-version.txt`).
 
 ## Ажил 1 — шаардлагаас тест кейс
 
@@ -73,7 +73,7 @@ GitHub public репозиторий: https://github.com/tsegmid12/F.CSA313-lab1
 
 ## Гүйцэтгэлийн хязгаар
 
-Pytest ба Playwright ажилласан. Шинэ local Git clone-оос pytest 26 тест PASS (`results/clone-pytest.txt`). Chromium татах CDN болон `npm ci`-ийн үед npm registry-ийн DNS lookup бүтэлгүйтсэн; локал Chrome-оор Playwright-ын таван шаардагдах кейс амжилттай шалгагдсан. `npm ci`-г сүлжээтэй орчинд clone дээр дахин ажиллуулж шалгах шаардлагатай. Public GitHub репозиторт push хийсэн. Teams Turn in-ийг оюутан гараар хийнэ. Нэр, кодыг оюутан өгөхийг хүлээж байна.
+Pytest ба Playwright ажилласан. Шинэ local Git clone-оос pytest 26 тест PASS (`results/clone-pytest.txt`). Chromium татах CDN болон `npm ci`-ийн үед npm registry-ийн DNS lookup бүтэлгүйтсэн; локал Chrome-оор Playwright-ын таван шаардагдах кейс амжилттай шалгагдсан. `npm ci`-г сүлжээтэй орчинд clone дээр дахин ажиллуулж шалгах шаардлагатай. Public GitHub репозиторт push хийсэн. Teams Turn in-ийг оюутан гараар хийнэ.
 
 
 
