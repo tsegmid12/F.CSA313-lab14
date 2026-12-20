@@ -1,0 +1,59 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.3, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\tsegm\AppData\Local\Python\pythoncore-3.14-64\python.exe
+cachedir: .pytest_cache
+rootdir: C:\4A\F.CSA313-lab14
+configfile: pyproject.toml
+plugins: anyio-4.13.0
+collecting ... collected 11 items
+
+tests_ai/test_validators.py::test_email_accepts_single_at_dotted_domain PASSED [  9%]
+tests_ai/test_validators.py::test_email_rejects_missing_at PASSED        [ 18%]
+tests_ai/test_validators.py::test_email_rejects_multiple_at FAILED       [ 27%]
+tests_ai/test_validators.py::test_email_rejects_domain_without_dot FAILED [ 36%]
+tests_ai/test_validators.py::test_email_rejects_empty_local_part FAILED  [ 45%]
+tests_ai/test_validators.py::test_email_rejects_test_domain PASSED       [ 54%]
+tests_ai/test_validators.py::test_email_accepts_subdomain_of_test_domain PASSED [ 63%]
+tests_ai/test_validators.py::test_password_short_is_weak PASSED          [ 72%]
+tests_ai/test_validators.py::test_password_long_digits_and_letters_is_strong PASSED [ 81%]
+tests_ai/test_validators.py::test_password_long_without_digit_is_medium PASSED [ 90%]
+tests_ai/test_validators.py::test_password_long_without_letter_is_medium PASSED [100%]
+
+================================== FAILURES ===================================
+_______________________ test_email_rejects_multiple_at ________________________
+
+>   def test_email_rejects_multiple_at(): assert is_valid_email('a@@b.com') is False
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert True is False
+E    +  where True = is_valid_email('a@@b.com')
+
+tests_ai\test_validators.py:5: AssertionError
+____________________ test_email_rejects_domain_without_dot ____________________
+
+>   def test_email_rejects_domain_without_dot(): assert is_valid_email('a@localhost') is False
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert True is False
+E    +  where True = is_valid_email('a@localhost')
+
+tests_ai\test_validators.py:6: AssertionError
+_____________________ test_email_rejects_empty_local_part _____________________
+
+>   def test_email_rejects_empty_local_part(): assert is_valid_email('@b.com') is False
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert True is False
+E    +  where True = is_valid_email('@b.com')
+
+tests_ai\test_validators.py:7: AssertionError
+============================== warnings summary ===============================
+..\..\Users\tsegm\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\tsegm\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests_ai/test_validators.py::test_email_rejects_multiple_at - Assertio...
+FAILED tests_ai/test_validators.py::test_email_rejects_domain_without_dot - A...
+FAILED tests_ai/test_validators.py::test_email_rejects_empty_local_part - Ass...
+=================== 3 failed, 8 passed, 1 warning in 1.22s ====================

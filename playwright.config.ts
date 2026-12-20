@@ -8,6 +8,9 @@ export default defineConfig({
   use: {
     actionTimeout: 10000,          // v2 дээр 30 сек биш 10 сек-д TimeoutError өгнө
     trace: 'retain-on-failure',
+    launchOptions: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE
+      ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE }
+      : {},
   },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
 });

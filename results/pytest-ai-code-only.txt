@@ -1,0 +1,27 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.3, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\tsegm\AppData\Local\Python\pythoncore-3.14-64\python.exe
+cachedir: .pytest_cache
+rootdir: C:\4A\F.CSA313-lab14
+configfile: pyproject.toml
+plugins: anyio-4.13.0
+collecting ... collected 8 items
+
+tests_ai_code_only/test_validators.py::test_email_without_at_returns_false PASSED [ 12%]
+tests_ai_code_only/test_validators.py::test_email_with_one_at_returns_true_even_without_domain_dot PASSED [ 25%]
+tests_ai_code_only/test_validators.py::test_email_with_multiple_at_returns_true PASSED [ 37%]
+tests_ai_code_only/test_validators.py::test_empty_local_part_is_accepted_by_current_code PASSED [ 50%]
+tests_ai_code_only/test_validators.py::test_test_domain_is_rejected PASSED [ 62%]
+tests_ai_code_only/test_validators.py::test_password_short_is_weak PASSED [ 75%]
+tests_ai_code_only/test_validators.py::test_password_with_letters_and_digits_is_strong PASSED [ 87%]
+tests_ai_code_only/test_validators.py::test_long_letters_only_is_medium PASSED [100%]
+
+============================== warnings summary ===============================
+..\..\Users\tsegm\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\tsegm\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 8 passed, 1 warning in 0.05s =========================

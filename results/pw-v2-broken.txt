@@ -1,0 +1,36 @@
+
+Running 1 test using 1 worker
+
+(node:22384) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 [chromium] › tests_pw\login.spec.ts:6:5 › id локатор — demo-v2.html (10.2s)
+
+
+  1) [chromium] › tests_pw\login.spec.ts:6:5 › id локатор — demo-v2.html ───────────────────────────
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+      - waiting for locator('#loginBtn')
+
+
+      4 | const pageUrl=(name:string)=>pathToFileURL(path.resolve(__dirname,'..',name)).href;
+      5 | const DEMO=process.env.DEMO??'demo-v1.html';
+    > 6 | test(`id локатор — ${DEMO}`,async({page})=>{await page.goto(pageUrl(DEMO));await page.locator('#loginBtn').click();});
+        |                                                                                                            ^
+      7 | test(`AI healing — ${DEMO}`,async({page})=>{await page.goto(pageUrl(DEMO));await page.locator('button.btn-primary').click();});
+      8 | test(`семантик локатор — ${DEMO}`,async({page})=>{await page.goto(pageUrl(DEMO));await page.getByRole('button',{name:'Нэвтрэх'}).click();});
+      9 |
+        at C:\4A\F.CSA313-lab14\tests_pw\login.spec.ts:6:108
+
+    Error Context: test-results\login-id-локатор-—-demo-v2-html-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\login-id-локатор-—-demo-v2-html-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\login-id-локатор-—-demo-v2-html-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests_pw\login.spec.ts:6:5 › id локатор — demo-v2.html ────────────────────────────

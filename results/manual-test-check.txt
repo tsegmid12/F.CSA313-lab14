@@ -1,1 +1,1 @@
-27 tests passed (direct function invocation; pytest runner unavailable)
+28 tests passed by direct function invocation as a supplementary smoke run; authoritative pytest runs are in pytest-final.txt and pytest-data.txt.
