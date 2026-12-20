@@ -1,0 +1,11 @@
+
+Running 3 tests using 1 worker
+
+(node:28656) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests_pw\login.spec.ts:6:5 › id локатор — demo-v1.html (2.1s)
+  -  2 [chromium] › tests_pw\login.spec.ts:7:5 › AI healing — demo-v1.html
+  ok 3 [chromium] › tests_pw\login.spec.ts:8:5 › семантик локатор — demo-v1.html (1.0s)
+
+  1 skipped
+  2 passed (10.3s)
