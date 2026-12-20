@@ -73,7 +73,7 @@ GitHub public репозиторий: https://github.com/tsegmid12/F.CSA313-lab1
 
 ## Гүйцэтгэлийн хязгаар
 
-Pytest ба Playwright ажилласан. Шинэ local Git clone-оос үндсэн 26 тест, synthetic data-ийн 2 тест тус тус PASS (`results/clone-pytest.txt`, `results/clone-data.txt`). Chromium татах CDN болон `npm ci`-ийн үед npm registry-ийн DNS lookup бүтэлгүйтсэн; локал Chrome-оор Playwright-ын таван шаардагдах кейс амжилттай шалгагдсан. `npm ci`-г сүлжээтэй орчинд clone дээр дахин ажиллуулж шалгах шаардлагатай. Public GitHub репозиторт push хийсэн. Teams Turn in-ийг оюутан гараар хийнэ.
+Pytest ба Playwright ажилласан. Шинэ local Git clone-оос `npm ci --prefer-offline` амжилттай, Playwright 2 PASS/1 зориуд skip, pytest-ийн үндсэн 26 тест PASS, synthetic data-ийн 2 тест PASS (`results/clone-playwright.txt`, `results/clone-pytest.txt`, `results/clone-data.txt`). Chromium татах CDN DNS-ээр хүрэхгүй байсан тул системийн Chrome-г ашигласан. Public GitHub репозиторт push хийсэн. Teams Turn in-ийг оюутан гараар хийнэ.
 
 
 
