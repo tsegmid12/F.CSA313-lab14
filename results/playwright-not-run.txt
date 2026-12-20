@@ -1,0 +1,1 @@
+Playwright-ийн командын гаралт үүсээгүй: npm install package татаж чадсангүй, browser dependency байхгүй. Энэ тэмдэглэл нь гүйцэтгэлийн лог биш.
