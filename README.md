@@ -45,7 +45,7 @@ GitHub public репозиторий: https://github.com/tsegmid12/F.CSA313-lab1
 | V4 | room: 3 орон, сонголтоор нэг кирилл жижиг үсэг | Validity | 3 | 91, 152, 219 |
 | V5 | Огнооны YYYY-MM-DD формат | Validity | 3 | 58, 147, 295 |
 | V6 | hire_date as-of огнооноос хойш биш | Validity | 2 | 46, 274 |
-| S1 | Нэр кирилл, илүү зайгүй; зураас зөвшөөрнө | Consistency | 13 | 14, 38, 55, 74, 99, 100, 102, 118, 172, 186, 218, 262, 288 |
+| S1 | Нэр зөвхөн кирилл үсэгтэй; зураас зөвшөөрнө, бусад тэмдэгт/зай хориотой | Consistency | 13 | 14, 38, 55, 74, 99, 100, 102, 118, 172, 186, 218, 262, 288 |
 | S2 | job_title зөвшөөрсөн жагсаалтад байх | Consistency | 0 | — |
 | S3 | education зөвшөөрсөн гурван утгын нэг байх | Consistency | 6 | 76, 122, 130, 182, 225, 229 |
 | A1 | unit_id лавлахад байх | Accuracy | 0 | — |
@@ -73,7 +73,7 @@ GitHub public репозиторий: https://github.com/tsegmid12/F.CSA313-lab1
 
 ## Гүйцэтгэлийн хязгаар
 
-Pytest ба Playwright ажилласан. Шинэ local Git clone-оос `npm ci --prefer-offline` амжилттай, Playwright 2 PASS/1 зориуд skip, pytest-ийн үндсэн 26 тест PASS, synthetic data-ийн 2 тест PASS (`results/clone-playwright.txt`, `results/clone-pytest.txt`, `results/clone-data.txt`). Chromium татах CDN DNS-ээр хүрэхгүй байсан тул системийн Chrome-г ашигласан. Public GitHub репозиторт push хийсэн. Teams Turn in-ийг оюутан гараар хийнэ.
+Pytest ба Playwright ажилласан. Шинэ local Git clone-оос `npm ci --prefer-offline` амжилттай, Playwright 2 PASS/1 зориуд skip, pytest-ийн үндсэн 27 тест PASS, synthetic data-ийн 2 тест PASS (`results/clone-playwright.txt`, `results/clone-pytest.txt`, `results/clone-data.txt`). Chromium татах CDN DNS-ээр хүрэхгүй байсан тул системийн Chrome-г ашигласан. Public GitHub репозиторт push хийсэн. Teams Turn in-ийг оюутан гараар хийнэ.
 
 
 

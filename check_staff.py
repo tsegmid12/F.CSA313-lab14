@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import csv, re, sys
+import csv, re, sys, unicodedata
 from collections import Counter
 from datetime import date
 AS_OF=date(2026,9,1)
@@ -47,7 +47,8 @@ def check_consistency(rows):
     for n,r in rows:
         for f in ('lastname','firstname'):
             v=r.get(f,'')
-            if v and (re.search('[A-Za-z]',v) or re.search(r'\s',v)):out.append((n,f'S1 {f} латин үсэг эсвэл зайтай'))
+            invalid=any(ch!='-' and not (unicodedata.category(ch).startswith('L') and 'CYRILLIC' in unicodedata.name(ch,'')) for ch in v)
+            if v and invalid:out.append((n,f'S1 {f} кирилл биш тэмдэгт эсвэл зайтай'))
         if r.get('job_title') and r['job_title'] not in TITLES:out.append((n,'S2 job_title жагсаалтад алга'))
         if r.get('education') and r['education'] not in {'Бакалавр','Магистр','Доктор'}:out.append((n,'S3 education жагсаалтад алга'))
     return out

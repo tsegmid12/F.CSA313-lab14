@@ -61,6 +61,10 @@ def test_consistency_clean_hyphenated_cyrillic_is_accepted():
     from check_staff import check_consistency
     assert check_consistency(rows_of(row(lastname="Бат-Эрдэнэ"))) == []
 
+def test_consistency_non_cyrillic_symbol_is_found():
+    from check_staff import check_consistency
+    assert check_consistency(rows_of(row(lastname="БатΩ")))
+
 def test_accuracy_mismatched_unit_name_is_found():
     from check_staff import check_accuracy
     assert check_accuracy(rows_of(row(unit_name="Буруу")), {"U01": "Зөв"})

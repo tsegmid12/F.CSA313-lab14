@@ -5,30 +5,31 @@ rootdir: C:\4A\F.CSA313-lab14
 configfile: pyproject.toml
 testpaths: tests_ai, test_check_staff.py
 plugins: anyio-4.13.0
-collecting ... collected 26 items
+collecting ... collected 27 items
 
 tests_ai/test_validators.py::test_email_accepts_single_at_dotted_domain PASSED [  3%]
 tests_ai/test_validators.py::test_email_rejects_missing_at PASSED        [  7%]
 tests_ai/test_validators.py::test_email_rejects_multiple_at PASSED       [ 11%]
-tests_ai/test_validators.py::test_email_rejects_domain_without_dot PASSED [ 15%]
-tests_ai/test_validators.py::test_email_rejects_empty_local_part PASSED  [ 19%]
-tests_ai/test_validators.py::test_email_rejects_test_domain PASSED       [ 23%]
-tests_ai/test_validators.py::test_email_accepts_subdomain_of_test_domain PASSED [ 26%]
-tests_ai/test_validators.py::test_password_short_is_weak PASSED          [ 30%]
-tests_ai/test_validators.py::test_password_long_digits_and_letters_is_strong PASSED [ 34%]
-tests_ai/test_validators.py::test_password_long_without_digit_is_medium PASSED [ 38%]
-tests_ai/test_validators.py::test_password_long_without_letter_is_medium PASSED [ 42%]
-test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 46%]
-test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 50%]
-test_check_staff.py::test_u2_duplicate_id_for_another_person PASSED      [ 53%]
-test_check_staff.py::test_completeness_missing_is_found PASSED           [ 57%]
-test_check_staff.py::test_completeness_clean_is_accepted PASSED          [ 61%]
-test_check_staff.py::test_validity_bad_email_is_found PASSED             [ 65%]
-test_check_staff.py::test_validity_clean_boundary_values_are_accepted PASSED [ 69%]
-test_check_staff.py::test_consistency_latin_name_is_found PASSED         [ 73%]
-test_check_staff.py::test_consistency_clean_hyphenated_cyrillic_is_accepted PASSED [ 76%]
-test_check_staff.py::test_accuracy_mismatched_unit_name_is_found PASSED  [ 80%]
-test_check_staff.py::test_accuracy_matching_reference_is_accepted PASSED [ 84%]
+tests_ai/test_validators.py::test_email_rejects_domain_without_dot PASSED [ 14%]
+tests_ai/test_validators.py::test_email_rejects_empty_local_part PASSED  [ 18%]
+tests_ai/test_validators.py::test_email_rejects_test_domain PASSED       [ 22%]
+tests_ai/test_validators.py::test_email_accepts_subdomain_of_test_domain PASSED [ 25%]
+tests_ai/test_validators.py::test_password_short_is_weak PASSED          [ 29%]
+tests_ai/test_validators.py::test_password_long_digits_and_letters_is_strong PASSED [ 33%]
+tests_ai/test_validators.py::test_password_long_without_digit_is_medium PASSED [ 37%]
+tests_ai/test_validators.py::test_password_long_without_letter_is_medium PASSED [ 40%]
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 44%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 48%]
+test_check_staff.py::test_u2_duplicate_id_for_another_person PASSED      [ 51%]
+test_check_staff.py::test_completeness_missing_is_found PASSED           [ 55%]
+test_check_staff.py::test_completeness_clean_is_accepted PASSED          [ 59%]
+test_check_staff.py::test_validity_bad_email_is_found PASSED             [ 62%]
+test_check_staff.py::test_validity_clean_boundary_values_are_accepted PASSED [ 66%]
+test_check_staff.py::test_consistency_latin_name_is_found PASSED         [ 70%]
+test_check_staff.py::test_consistency_clean_hyphenated_cyrillic_is_accepted PASSED [ 74%]
+test_check_staff.py::test_consistency_non_cyrillic_symbol_is_found PASSED [ 77%]
+test_check_staff.py::test_accuracy_mismatched_unit_name_is_found PASSED  [ 81%]
+test_check_staff.py::test_accuracy_matching_reference_is_accepted PASSED [ 85%]
 test_check_staff.py::test_timeliness_old_date_is_found PASSED            [ 88%]
 test_check_staff.py::test_timeliness_threshold_date_is_accepted PASSED   [ 92%]
 test_check_staff.py::test_k_anonymity_singleton_is_returned PASSED       [ 96%]
@@ -43,4 +44,4 @@ test_check_staff.py::test_k_anonymity_repeated_group_is_not_returned PASSED [100
     from _pytest.python import CallSpec2
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-======================== 26 passed, 1 warning in 0.06s ========================
+======================== 27 passed, 1 warning in 0.04s ========================
