@@ -71,6 +71,7 @@
 
 ## Гүйцэтгэлийн хязгаар
 
-Pytest ба Playwright ажилласан. Chromium татах CDN болон `npm ci`-ийн үед npm registry-ийн DNS lookup бүтэлгүйтсэн; локал Chrome-оор Playwright-ын таван шаардагдах кейс амжилттай шалгагдсан. GitHub public push, Teams Turn in-ийг энэ ажлын хүрээнд хийгээгүй. Нэр/кодоо бөглөж, remote-д push хийж, clone дээр `npm ci`-г сүлжээтэй орчинд дахин баталгаажуулах шаардлагатай.
+Pytest ба Playwright ажилласан. Шинэ local Git clone-оос pytest 26 тест PASS (`results/clone-pytest.txt`). Chromium татах CDN болон `npm ci`-ийн үед npm registry-ийн DNS lookup бүтэлгүйтсэн; локал Chrome-оор Playwright-ын таван шаардагдах кейс амжилттай шалгагдсан. `npm ci`-г сүлжээтэй орчинд clone дээр дахин ажиллуулж шалгах шаардлагатай. GitHub public push хийгдээгүй; Teams Turn in-ийг оюутан гараар хийнэ. Нэр, кодыг оюутан өгөхийг хүлээж байна.
+
 
 
