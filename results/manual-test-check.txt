@@ -1,0 +1,1 @@
+27 tests passed (direct function invocation; pytest runner unavailable)
