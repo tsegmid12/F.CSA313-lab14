@@ -1,0 +1,5 @@
+name,email,age,country,role
+Bad One,broken-email,200,Mongolia,analyst
+Bad Two,duplicate@example.test,25,,developer
+Bad Three,duplicate@example.test,-3,Korea,
+Bad Four,,abc,Japan,manager
