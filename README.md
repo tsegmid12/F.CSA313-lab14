@@ -28,7 +28,7 @@ GitHub public репозиторий: https://github.com/tsegmid12/F.CSA313-lab1
 
 ## Ажил 4 — synthetic өгөгдөл
 
-`users.csv` 20 зохиомол мөртэй, example.test email ашигладаг. `check_data.py` мөрийн тоо, email duplicate/format, насны муж, хоосон утгыг шалгана. `users-bad.csv` 5-аас олон зориудын доголдолтой; `results/check-bad.txt` алдаа бүрийг харуулна. Эхний өгөгдөл цэвэр байсан тул дахин генераци хийгээгүй. Prompt-ийн тэмдэглэл `prompts/ajil4.md`.
+`users.csv` 20 зохиомол мөртэй, example.test email ашигладаг. `check_data.py` мөрийн тоо, email duplicate/format, насны муж, хоосон утгыг шалгана. `users-bad.csv` 5-аас олон зориудын доголдолтой; `results/check-bad.txt` алдаа бүрийг харуулна. Эхний өгөгдөл `results/check-v1.txt`-д цэвэр гарсан; prompt-ын хоёр дахь хувилбараар дахин үүсгэж `results/check-v2.txt`-д шалгахад мөн цэвэр. Хоёр prompt болон AI гаралтыг `prompts/ajil4.md`-д хадгалсан.
 
 ## Ажил 5 — staff чанар
 
