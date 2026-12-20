@@ -1,4 +1,4 @@
-AI-ийн нэр, загвар: ChatGPT Codex, GPT-6
+AI туслах, загвар: Codex (GPT-6)
 Огноо: 2026-12-20
 
 Prompt (raw):
